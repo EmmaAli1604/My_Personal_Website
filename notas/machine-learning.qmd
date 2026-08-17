@@ -1,0 +1,17 @@
+---
+title: "Machine Learning"
+---
+
+## Introducción
+
+*(Agrega aquí tus notas sobre Machine Learning.)*
+
+## Conceptos clave
+
+- Concepto 1
+- Concepto 2
+- Concepto 3
+
+## Referencias
+
+- *(Agrega aquí tus fuentes: libros, artículos, cursos.)*

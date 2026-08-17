@@ -1,0 +1,47 @@
+project:
+  type: website
+
+website:
+  title: "Emma Jiménez Sánchez"
+  favicon: img/foto-perfil.jpg
+  navbar:
+    background: "#3b2c5e"
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: experiencia.qmd
+        text: Experiencia
+      - href: educacion.qmd
+        text: "Educación y Certificados"
+      - href: comunidad.qmd
+        text: Comunidad
+      - href: proyectos.qmd
+        text: Proyectos
+      - text: Notas
+        menu:
+          - href: notas/index.qmd
+            text: "Todas las notas"
+          - href: notas/retail.qmd
+            text: Retail
+          - href: notas/almacenes-mineria.qmd
+            text: "Almacenes y minería de datos"
+          - href: notas/analisis-datos.qmd
+            text: "Análisis de datos"
+          - href: notas/machine-learning.qmd
+            text: "Machine Learning"
+          - href: notas/deep-learning.qmd
+            text: "Deep Learning"
+          - href: notas/multicriteria-optimization.qmd
+            text: "Multicriteria Optimization"
+    right:
+      - icon: linkedin
+        href: https://linkedin.com/in/TU-USUARIO
+      - icon: github
+        href: https://github.com/TU-USUARIO
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full

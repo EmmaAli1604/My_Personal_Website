@@ -1,0 +1,31 @@
+---
+title: "Proyectos"
+---
+
+::: {.card-grid}
+
+::: {.info-card}
+### Predictive Analysis: More than just a number
+
+::: {.meta}
+[Ver en GitHub →](https://github.com/TU-USUARIO/predictive-analysis)
+:::
+
+- Liderazgo en limpieza de datos, imputación estadística y análisis exploratorio de un dataset con 113k registros, asegurando datos de alta calidad y libres de sesgo para reporting preciso.
+- Entrenamiento de un modelo de clasificación Random Forest (Scikit-Learn), alcanzando 96% de precisión en la identificación de patrones y tendencias predictivas clave.
+- Despliegue de un dashboard de monitoreo en tiempo real con Streamlit para la visualización de métricas geográficas y de negocio críticas.
+:::
+
+::: {.info-card}
+### Capyweather: Meteorological & Flight Data Query System
+
+::: {.meta}
+[Ver en GitHub →](https://github.com/TU-USUARIO/capyweather)
+:::
+
+- Desarrollo de infraestructura backend escalable con Flask para el procesamiento de solicitudes climáticas en tiempo real, integrado con datos de viajes.
+- Procesamiento y análisis de un dataset a gran escala de más de 100,000 boletos de vuelos comerciales, generando reportes resumen e identificando tendencias clave de viaje.
+- Creación de un frontend interactivo con HTML, CSS y JavaScript para visualizar datos de forma efectiva y atractiva para los usuarios.
+:::
+
+:::

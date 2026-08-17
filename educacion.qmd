@@ -1,0 +1,54 @@
+---
+title: "Educación y Certificados"
+---
+
+## Educación
+
+::: {.card-grid}
+
+::: {.info-card}
+### B.S. en Ciencias de la Computación
+
+::: {.meta}
+Universidad Nacional Autónoma de México (UNAM) · 2022 – 2026
+:::
+
+80% de créditos completados. Formación con enfoque en analítica de datos, reporting y business intelligence.
+:::
+
+:::
+
+## Certificaciones profesionales
+
+::: {.card-grid}
+
+::: {.info-card}
+### Relational Database Systems
+UNAM
+:::
+
+::: {.info-card}
+### Excel Associate
+Office 2019
+:::
+
+::: {.info-card}
+### Intro to Data Science
+Cisco
+:::
+
+::: {.info-card}
+### Introduction to Snowflake
+DataCamp
+:::
+
+::: {.info-card}
+### SCRUM Fundamentals
+SCRUMstudy
+:::
+
+::: {.info-card}
+### Aspire Leaders Program
+:::
+
+:::

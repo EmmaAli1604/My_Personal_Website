@@ -1,0 +1,42 @@
+---
+title: ""
+---
+
+::: {.hero-split}
+
+::: {.hero-text}
+# Emma Alicia Jiménez Sánchez
+
+::: {.hero-subtitle}
+Data Analytics · Reporting & Business Intelligence
+:::
+
+B.S. en Ciencias de la Computación (UNAM) con enfoque en analítica de datos, reporting y business intelligence. Capacidad comprobada para transformar datos crudos en insights accionables y reportes estratégicos que impulsan el desempeño comercial y la eficiencia operativa.
+
+Experta en Python, SQL y en la creación de dashboards dinámicos para comunicar métricas complejas a stakeholders. Co-fundadora de **TechSisters** y profesional bajo metodologías **Agile/SCRUM**, conectando la ingeniería de datos técnica con la estrategia de negocio.
+
+::: {.contact-links}
+[LinkedIn](https://linkedin.com/in/TU-USUARIO)
+[GitHub](https://github.com/TU-USUARIO)
+[LeetCode](https://leetcode.com/TU-USUARIO)
+[Credly](https://credly.com/users/TU-USUARIO)
+[Email](mailto:emmaschz0612@gmail.com)
+:::
+:::
+
+::: {.hero-image}
+![](img/foto-perfil.jpg)
+:::
+
+:::
+
+## Stack técnico
+
+::: {.tag}Python (Pandas, NumPy, Scikit-Learn, Plotly, Dash, Flask):::
+::: {.tag}SQL (MySQL, PostgreSQL):::
+::: {.tag}Java:::
+::: {.tag}ETL Pipelines:::
+::: {.tag}Snowflake:::
+::: {.tag}Git & GitHub:::
+::: {.tag}LaTeX:::
+::: {.tag}SCRUM:::

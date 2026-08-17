@@ -1,0 +1,33 @@
+---
+title: "Comunidad"
+---
+
+::: {.card-grid}
+
+::: {.info-card}
+### Co-fundadora — TechSisters
+
+::: {.meta}
+Comunidad tech
+:::
+
+Co-fundadora de TechSisters, iniciativa enfocada en impulsar la participación de mujeres en tecnología y ciencia de datos.
+
+*(Agrega aquí más detalle: misión de la comunidad, actividades organizadas, número de integrantes, alianzas, etc.)*
+:::
+
+::: {.info-card}
+### AWSome Women Summit LATAM México
+
+::: {.meta}
+Participación en el summit
+:::
+
+*(Agrega aquí el contexto de tu participación: ponente, asistente, panelista, etc., y qué se abordó.)*
+:::
+
+:::
+
+::: {.callout-note}
+Esta sección está lista para que agregues más tarjetas — solo copia el bloque `.info-card` y cambia el contenido.
+:::

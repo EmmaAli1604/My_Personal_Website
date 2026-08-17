@@ -1,0 +1,39 @@
+---
+title: "Notas"
+---
+
+Apuntes y resúmenes por tema.
+
+::: {.card-grid}
+
+::: {.info-card}
+### Retail
+[Ver notas →](retail.qmd)
+:::
+
+::: {.info-card}
+### Almacenes y minería de datos
+[Ver notas →](almacenes-mineria.qmd)
+:::
+
+::: {.info-card}
+### Análisis de datos
+[Ver notas →](analisis-datos.qmd)
+:::
+
+::: {.info-card}
+### Machine Learning
+[Ver notas →](machine-learning.qmd)
+:::
+
+::: {.info-card}
+### Deep Learning
+[Ver notas →](deep-learning.qmd)
+:::
+
+::: {.info-card}
+### Multicriteria Optimization
+[Ver notas →](multicriteria-optimization.qmd)
+:::
+
+:::

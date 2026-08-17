@@ -1,0 +1,17 @@
+---
+title: "Multicriteria Optimization"
+---
+
+## Introducción
+
+*(Agrega aquí tus notas sobre Multicriteria Optimization.)*
+
+## Conceptos clave
+
+- Concepto 1
+- Concepto 2
+- Concepto 3
+
+## Referencias
+
+- *(Agrega aquí tus fuentes: libros, artículos, cursos.)*

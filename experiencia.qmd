@@ -1,0 +1,31 @@
+---
+title: "Experiencia Profesional"
+---
+
+::: {.card-grid}
+
+::: {.info-card}
+### Data Science Intern
+
+::: {.meta}
+Arkham Technologies · Híbrido, Ciudad de México · Feb 2026 – Presente
+:::
+
+- Diseño y optimización de modelos de Machine Learning y Generative AI, evaluando arquitecturas de redes neuronales y modelos transformer para resolver retos de negocio y operativos específicos.
+- Desarrollo de pipelines integrales de visualización de datos y reportes automatizados para traducir métricas de desempeño complejas en insights accionables para stakeholders y equipos comerciales.
+- Redacción de documentación técnica detallada sobre la lógica algorítmica, el preprocesamiento de datos y el impacto de negocio tangible de los modelos de IA desarrollados.
+:::
+
+::: {.info-card}
+### Process Automation Intern
+
+::: {.meta}
+Banco de México (Banxico) · Presencial, Ciudad de México · Jul 2025 – Ene 2026
+:::
+
+- Automatización de la gestión de inventario de activos de información y reporting mediante el desarrollo de aplicaciones web con Streamlit, reduciendo errores manuales y tiempos de generación de reportes.
+- Implementación de scripts robustos en Python para procesos de Extracción, Transformación y Carga (ETL) de datos internos, asegurando alta integridad de datos para el reporting institucional.
+- Liderazgo técnico en la creación de herramientas interactivas de monitoreo y dashboards con Plotly, facilitando el seguimiento de KPIs y mejorando la eficiencia operativa en proyectos de gestión multifuncionales.
+:::
+
+:::
