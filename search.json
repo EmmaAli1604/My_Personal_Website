@@ -1,0 +1,233 @@
+[
+  {
+    "objectID": "proyectos.html",
+    "href": "proyectos.html",
+    "title": "Proyectos",
+    "section": "",
+    "text": "Predictive Analysis: More than just a number\n\nVer en GitHub →\n\n\nLiderazgo en limpieza de datos, imputación estadística y análisis exploratorio de un dataset con 113k registros, asegurando datos de alta calidad y libres de sesgo para reporting preciso.\nEntrenamiento de un modelo de clasificación Random Forest (Scikit-Learn), alcanzando 96% de precisión en la identificación de patrones y tendencias predictivas clave.\nDespliegue de un dashboard de monitoreo en tiempo real con Streamlit para la visualización de métricas geográficas y de negocio críticas.\n\n\n\nCapyweather: Meteorological & Flight Data Query System\n\nVer en GitHub →\n\n\nDesarrollo de infraestructura backend escalable con Flask para el procesamiento de solicitudes climáticas en tiempo real, integrado con datos de viajes.\nProcesamiento y análisis de un dataset a gran escala de más de 100,000 boletos de vuelos comerciales, generando reportes resumen e identificando tendencias clave de viaje.\nCreación de un frontend interactivo con HTML, CSS y JavaScript para visualizar datos de forma efectiva y atractiva para los usuarios."
+  },
+  {
+    "objectID": "notas/multicriteria-optimization.html",
+    "href": "notas/multicriteria-optimization.html",
+    "title": "Multicriteria Optimization",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Multicriteria Optimization.)"
+  },
+  {
+    "objectID": "notas/multicriteria-optimization.html#introducción",
+    "href": "notas/multicriteria-optimization.html#introducción",
+    "title": "Multicriteria Optimization",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Multicriteria Optimization.)"
+  },
+  {
+    "objectID": "notas/multicriteria-optimization.html#conceptos-clave",
+    "href": "notas/multicriteria-optimization.html#conceptos-clave",
+    "title": "Multicriteria Optimization",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/multicriteria-optimization.html#referencias",
+    "href": "notas/multicriteria-optimization.html#referencias",
+    "title": "Multicriteria Optimization",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  },
+  {
+    "objectID": "notas/index.html",
+    "href": "notas/index.html",
+    "title": "Notas",
+    "section": "",
+    "text": "Apuntes y resúmenes por tema.\n\n\nRetail\nVer notas →\n\n\nAlmacenes y minería de datos\nVer notas →\n\n\nAnálisis de datos\nVer notas →\n\n\nMachine Learning\nVer notas →\n\n\nDeep Learning\nVer notas →\n\n\nMulticriteria Optimization\nVer notas →"
+  },
+  {
+    "objectID": "notas/analisis-datos.html",
+    "href": "notas/analisis-datos.html",
+    "title": "Análisis de Datos",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Análisis de Datos.)"
+  },
+  {
+    "objectID": "notas/analisis-datos.html#introducción",
+    "href": "notas/analisis-datos.html#introducción",
+    "title": "Análisis de Datos",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Análisis de Datos.)"
+  },
+  {
+    "objectID": "notas/analisis-datos.html#conceptos-clave",
+    "href": "notas/analisis-datos.html#conceptos-clave",
+    "title": "Análisis de Datos",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/analisis-datos.html#referencias",
+    "href": "notas/analisis-datos.html#referencias",
+    "title": "Análisis de Datos",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Emma Alicia Jiménez Sánchez",
+    "section": "",
+    "text": "Data Analytics · Reporting & Business Intelligence\n\nB.S. en Ciencias de la Computación (UNAM) con enfoque en analítica de datos, reporting y business intelligence. Capacidad comprobada para transformar datos crudos en insights accionables y reportes estratégicos que impulsan el desempeño comercial y la eficiencia operativa.\nExperta en Python, SQL y en la creación de dashboards dinámicos para comunicar métricas complejas a stakeholders. Co-fundadora de TechSisters y profesional bajo metodologías Agile/SCRUM, conectando la ingeniería de datos técnica con la estrategia de negocio.\n\nLinkedIn GitHub LeetCode Credly Email"
+  },
+  {
+    "objectID": "index.html#stack-técnico",
+    "href": "index.html#stack-técnico",
+    "title": "Emma Alicia Jiménez Sánchez",
+    "section": "Stack técnico",
+    "text": "Stack técnico\n::: {.tag}Python (Pandas, NumPy, Scikit-Learn, Plotly, Dash, Flask)::: ::: {.tag}SQL (MySQL, PostgreSQL)::: ::: {.tag}Java::: ::: {.tag}ETL Pipelines::: ::: {.tag}Snowflake::: ::: {.tag}Git & GitHub::: ::: {.tag}LaTeX::: ::: {.tag}SCRUM:::"
+  },
+  {
+    "objectID": "educacion.html",
+    "href": "educacion.html",
+    "title": "Educación y Certificados",
+    "section": "",
+    "text": "Universidad Nacional Autónoma de México (UNAM) · 2022 – 2026\n\n80% de créditos completados. Formación con enfoque en analítica de datos, reporting y business intelligence."
+  },
+  {
+    "objectID": "educacion.html#educación",
+    "href": "educacion.html#educación",
+    "title": "Educación y Certificados",
+    "section": "",
+    "text": "Universidad Nacional Autónoma de México (UNAM) · 2022 – 2026\n\n80% de créditos completados. Formación con enfoque en analítica de datos, reporting y business intelligence."
+  },
+  {
+    "objectID": "educacion.html#certificaciones-profesionales",
+    "href": "educacion.html#certificaciones-profesionales",
+    "title": "Educación y Certificados",
+    "section": "Certificaciones profesionales",
+    "text": "Certificaciones profesionales\n\n\nRelational Database Systems\nUNAM\n\n\nExcel Associate\nOffice 2019\n\n\nIntro to Data Science\nCisco\n\n\nIntroduction to Snowflake\nDataCamp\n\n\nSCRUM Fundamentals\nSCRUMstudy\n\n\nAspire Leaders Program"
+  },
+  {
+    "objectID": "comunidad.html",
+    "href": "comunidad.html",
+    "title": "Comunidad",
+    "section": "",
+    "text": "Co-fundadora — TechSisters\n\nComunidad tech\n\nCo-fundadora de TechSisters, iniciativa enfocada en impulsar la participación de mujeres en tecnología y ciencia de datos.\n(Agrega aquí más detalle: misión de la comunidad, actividades organizadas, número de integrantes, alianzas, etc.)\n\n\nAWSome Women Summit LATAM México\n\nParticipación en el summit\n\n(Agrega aquí el contexto de tu participación: ponente, asistente, panelista, etc., y qué se abordó.)\n\n\n\n\n\n\n\n\nNote\n\n\n\nEsta sección está lista para que agregues más tarjetas — solo copia el bloque .info-card y cambia el contenido."
+  },
+  {
+    "objectID": "experiencia.html",
+    "href": "experiencia.html",
+    "title": "Experiencia Profesional",
+    "section": "",
+    "text": "Data Science Intern\n\nArkham Technologies · Híbrido, Ciudad de México · Feb 2026 – Presente\n\n\nDiseño y optimización de modelos de Machine Learning y Generative AI, evaluando arquitecturas de redes neuronales y modelos transformer para resolver retos de negocio y operativos específicos.\nDesarrollo de pipelines integrales de visualización de datos y reportes automatizados para traducir métricas de desempeño complejas en insights accionables para stakeholders y equipos comerciales.\nRedacción de documentación técnica detallada sobre la lógica algorítmica, el preprocesamiento de datos y el impacto de negocio tangible de los modelos de IA desarrollados.\n\n\n\nProcess Automation Intern\n\nBanco de México (Banxico) · Presencial, Ciudad de México · Jul 2025 – Ene 2026\n\n\nAutomatización de la gestión de inventario de activos de información y reporting mediante el desarrollo de aplicaciones web con Streamlit, reduciendo errores manuales y tiempos de generación de reportes.\nImplementación de scripts robustos en Python para procesos de Extracción, Transformación y Carga (ETL) de datos internos, asegurando alta integridad de datos para el reporting institucional.\nLiderazgo técnico en la creación de herramientas interactivas de monitoreo y dashboards con Plotly, facilitando el seguimiento de KPIs y mejorando la eficiencia operativa en proyectos de gestión multifuncionales."
+  },
+  {
+    "objectID": "notas/almacenes-mineria.html",
+    "href": "notas/almacenes-mineria.html",
+    "title": "Almacenes y Minería de Datos",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Almacenes y Minería de Datos.)"
+  },
+  {
+    "objectID": "notas/almacenes-mineria.html#introducción",
+    "href": "notas/almacenes-mineria.html#introducción",
+    "title": "Almacenes y Minería de Datos",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Almacenes y Minería de Datos.)"
+  },
+  {
+    "objectID": "notas/almacenes-mineria.html#conceptos-clave",
+    "href": "notas/almacenes-mineria.html#conceptos-clave",
+    "title": "Almacenes y Minería de Datos",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/almacenes-mineria.html#referencias",
+    "href": "notas/almacenes-mineria.html#referencias",
+    "title": "Almacenes y Minería de Datos",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  },
+  {
+    "objectID": "notas/deep-learning.html",
+    "href": "notas/deep-learning.html",
+    "title": "Deep Learning",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Deep Learning.)"
+  },
+  {
+    "objectID": "notas/deep-learning.html#introducción",
+    "href": "notas/deep-learning.html#introducción",
+    "title": "Deep Learning",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Deep Learning.)"
+  },
+  {
+    "objectID": "notas/deep-learning.html#conceptos-clave",
+    "href": "notas/deep-learning.html#conceptos-clave",
+    "title": "Deep Learning",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/deep-learning.html#referencias",
+    "href": "notas/deep-learning.html#referencias",
+    "title": "Deep Learning",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  },
+  {
+    "objectID": "notas/machine-learning.html",
+    "href": "notas/machine-learning.html",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Machine Learning.)"
+  },
+  {
+    "objectID": "notas/machine-learning.html#introducción",
+    "href": "notas/machine-learning.html#introducción",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Machine Learning.)"
+  },
+  {
+    "objectID": "notas/machine-learning.html#conceptos-clave",
+    "href": "notas/machine-learning.html#conceptos-clave",
+    "title": "Machine Learning",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/machine-learning.html#referencias",
+    "href": "notas/machine-learning.html#referencias",
+    "title": "Machine Learning",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  },
+  {
+    "objectID": "notas/retail.html",
+    "href": "notas/retail.html",
+    "title": "Retail",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Retail.)"
+  },
+  {
+    "objectID": "notas/retail.html#introducción",
+    "href": "notas/retail.html#introducción",
+    "title": "Retail",
+    "section": "",
+    "text": "(Agrega aquí tus notas sobre Retail.)"
+  },
+  {
+    "objectID": "notas/retail.html#conceptos-clave",
+    "href": "notas/retail.html#conceptos-clave",
+    "title": "Retail",
+    "section": "Conceptos clave",
+    "text": "Conceptos clave\n\nConcepto 1\nConcepto 2\nConcepto 3"
+  },
+  {
+    "objectID": "notas/retail.html#referencias",
+    "href": "notas/retail.html#referencias",
+    "title": "Retail",
+    "section": "Referencias",
+    "text": "Referencias\n\n(Agrega aquí tus fuentes: libros, artículos, cursos.)"
+  }
+]

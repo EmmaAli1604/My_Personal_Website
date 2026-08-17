@@ -1,0 +1,149 @@
+:root {
+  --rosa: #e779c1;
+  --morado: #6c4fa3;
+  --morado-oscuro: #3b2c5e;
+  --azul: #4a90d9;
+}
+
+body {
+  color: #2c2c3a;
+}
+
+h1, h2, h3 {
+  color: var(--morado-oscuro);
+}
+
+h2 {
+  border-bottom: 3px solid var(--rosa);
+  padding-bottom: 0.2em;
+  margin-top: 1.4em;
+}
+
+a {
+  color: var(--morado);
+}
+a:hover {
+  color: var(--rosa);
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, var(--azul), var(--morado), var(--rosa)) !important;
+}
+.navbar-title, .nav-link {
+  color: white !important;
+}
+
+/* ---------- Hero de Inicio ---------- */
+.hero-split {
+  display: flex;
+  align-items: center;
+  gap: 3em;
+  margin: 1.5em 0 2.5em 0;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 420px;
+}
+
+.hero-text h1 {
+  font-size: 2.3em;
+  margin-bottom: 0.15em;
+  background: linear-gradient(90deg, var(--azul), var(--morado), var(--rosa));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.15em;
+  color: var(--morado);
+  font-weight: 600;
+  margin-bottom: 0.8em;
+}
+
+.hero-text p {
+  font-size: 1.05em;
+  line-height: 1.65;
+}
+
+.hero-image {
+  flex: 0 1 280px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(108, 79, 163, 0.35);
+}
+
+.contact-links {
+  display: flex;
+  gap: 0.8em;
+  flex-wrap: wrap;
+  margin-top: 1.2em;
+}
+
+.contact-links a {
+  background: linear-gradient(90deg, var(--azul), var(--morado));
+  color: white !important;
+  padding: 0.45em 1em;
+  border-radius: 20px;
+  font-size: 0.9em;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-links a:hover {
+  background: linear-gradient(90deg, var(--morado), var(--rosa));
+}
+
+@media (max-width: 700px) {
+  .hero-split { flex-direction: column-reverse; text-align: center; }
+  .contact-links { justify-content: center; }
+}
+
+/* ---------- Tarjetas (experiencia / proyectos / notas) ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.4em;
+  margin-top: 1.2em;
+}
+
+.info-card {
+  background: #faf8fd;
+  border: 1px solid #e6def5;
+  border-left: 5px solid var(--morado);
+  border-radius: 10px;
+  padding: 1.4em;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(108, 79, 163, 0.15);
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: var(--morado-oscuro);
+}
+
+.info-card .meta {
+  color: var(--rosa);
+  font-weight: 600;
+  font-size: 0.9em;
+  margin-bottom: 0.6em;
+}
+
+/* Badges de skills / tags */
+.tag {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--azul), var(--morado));
+  color: white;
+  padding: 0.25em 0.75em;
+  border-radius: 14px;
+  font-size: 0.8em;
+  margin: 0.15em 0.25em 0.15em 0;
+}
